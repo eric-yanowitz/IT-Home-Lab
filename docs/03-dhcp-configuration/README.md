@@ -6,7 +6,7 @@ Install and set up DHCP server on `NYC-DC01`.
 ## DHCP Server
 Install DHCP server in Server Manager through **Manage** > **Add Roles and Features** > select **DHCP Server** > click **Add Features** > continue with default settings to installation. 
 
-## Authorize DHCP
+## DHCP Authorization
 Authorize DHCP in Active Directory by clicking flag > **Complete DHCP configuration** > **Commit** with current credentials.
 
 ## DHCP Configuration
