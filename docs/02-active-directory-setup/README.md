@@ -15,6 +15,6 @@ Add a new forest because no AD infrastructure is set up yet and an AD domain mus
 ## Verification
 Confirm both services are installed and running, domain and forest names match `servicedesk.lab`, `NYC-DC01` is configured as a Global Catalog server at `192.168.10.10`, and `servicedesk.lab` exists as a primary DNS zone.
 
-<img src="NYC-DC01-ad-verification.png" alt="Active Directory Verification" width="900">
+<img src="01-ad-verification.png" alt="Active Directory Verification" width="900">
 
-<img src="NYC-DC01-dns-zones.png" alt="DNS Server Zones" width="900">
+<img src="02-dns-zones.png" alt="DNS Server Zones" width="900">

@@ -18,4 +18,4 @@ Authorize the DHCP server in Active Directory to allow it to issue leases. Confi
 ## Verification
 Confirm DHCP is installed and running. Verify DHCP server is authorized in Active Directory. Confirm scope is active and IP address range is correct. Verify lease duration, router, DNS domain name, and DNS server options have the correct values.
 
-<img src="03-dhcp-configuration.png" alt="DHCP Configuration" width="900">
+<img src="01-dhcp-configuration.png" alt="DHCP Configuration" width="900">

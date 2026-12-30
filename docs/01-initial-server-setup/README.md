@@ -17,4 +17,4 @@ Change server to static IP for addressing consistency and to avoid dependencies 
 ## Verification
 Verify changes with `ipconfig /all`: DHCP is disabled, IPv4 address is correct and no longer an APIPA address, and subnet mask, preferred DNS server address, and default gateway are correct.
 
-<img src="NYC-DC01-static-ip-config.png" alt="Static IP Configuration" width="900">
+<img src="01-static-ip-configuration.png" alt="Static IP Configuration" width="900">
